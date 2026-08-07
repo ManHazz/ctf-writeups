@@ -4,7 +4,7 @@
 **Target IP:** 172.16.63.135 (VMware host-only, vmnet1)
 **Attacker IP:** 172.16.63.1
 **OS:** Alpine Linux (kernel 7.0.10-0-stable, fictional version string)
-**Difficulty:** Medium
+**Difficulty:** Easy
 
 ---
 
