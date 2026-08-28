@@ -15,6 +15,14 @@ A collection of CTF and boot2root writeups, recon through root/flag, dead ends i
 | Rooted | Easy | UPnP/SSDP device-description credential leak + SUID binary executing arbitrary programs as root | [hackmyvm/Easy/Rooted](hackmyvm/Easy/Rooted/rooted-writeup.md) |
 | Yuan114 | Easy | Read-only LFI + `/proc` credential leak + sudo script logic flaw | [hackmyvm/Easy/Yuan114](hackmyvm/Easy/Yuan114/yuan114-writeup.md) |
 
+### picoCTF
+
+| Challenge | Category | Difficulty | Core vuln | Writeup |
+|---|---|---|---|---|
+| No FA | Web | Medium | SHA-256 cred crack + Flask session-cookie decode (zlib+base64) exposing OTP | [picoctf/web/medium/No FA](picoctf/web/medium/No%20FA/writeup/nofa-writeup.md) |
+| Secret Box | Web | Medium | INSERT-based PostgreSQL SQLi via `\|\|` string concatenation to exfiltrate admin password into own record | [picoctf/web/medium/Secret Box](picoctf/web/medium/Secret%20Box/writeup/secretbox-writeup.md) |
+| Trickster | Web | Medium | Magic-byte + double-extension bypass (`script.png.php`) → PHP webshell in uploads dir | [picoctf/web/medium/Trickster](picoctf/web/medium/Trickster/writeup/trickster-writeup.md) |
+
 ### HackTheBox
 
 | Event | Category | Challenge | Core vuln | Writeup |
