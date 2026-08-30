@@ -29,6 +29,27 @@ A collection of CTF and boot2root writeups, recon through root/flag, dead ends i
 |---|---|---|---|---|
 | Cyber Apocalypse | Web | Gatery | Signed-cookie verification bypass in a pinned Elysia version | [hackthebox/cyber-apocalypse/web/gatery](hackthebox/cyber-apocalypse/web/gatery/gatery-writeup.md) |
 
+### 3108CTF
+
+Malaysia-themed CTF (Merdeka weekend). Flavor text and challenge names are in Malay; flag format `3108{...}`.
+
+| Category | Challenge | Points | Core vuln | Writeup |
+|---|---|---|---|---|
+| Crypto | Surat Pahlawan | 100 | Diffie-Hellman with tiny private-key + IV search spaces, all cracked inside a 60 s session window | [3108/crypto/surat-pahlawan](3108/crypto/surat-pahlawan/surat-pahlawan-writeup.md) |
+| Crypto | Surat Pertabalan | 100 | Vigenère (key `KERAJAAN`) chained through a macro-laden `.docm` hex tree | [3108/crypto/surat-pertabalan](3108/crypto/surat-pertabalan/surat-pertabalan-writeup.md) |
+| Crypto | Warkah Tergulung | 100 | RSA LSB decryption oracle on outer seal + Coppersmith on `e=3` inner seal sharing a 256-bit prefix | [3108/crypto/warkah-tergulung](3108/crypto/warkah-tergulung/warkah-tergulung-writeup.md) |
+| Forensics | Risalah Istana Anak Bukit | 500 | Hidden URL buried in a Thunderbird syslog + wordlist-cracked archive password | [3108/forensics/risalah-istana-anak-bukit](3108/forensics/risalah-istana-anak-bukit/risalah-istana-anak-bukit-writeup.md) |
+| Misc | Cap Mohor Sembilan Mata | — | Rotating-stencil (grille) cipher over a 6×6 letter grid, rotation count derived from Melaka sultanate trivia | [3108/misc/cap-mohor-sembilan-mata](3108/misc/cap-mohor-sembilan-mata/cap-mohor-sembilan-mata-writeup.md) |
+| Misc | Persemadian Seorang Raja | — | Pure OSINT/sejarah — genealogy clues pin Sultan Alauddin Riayat Shah I's burial site | [3108/misc/persemadian-seorang-raja](3108/misc/persemadian-seorang-raja/persemadian-seorang-raja-writeup.md) |
+| Misc | Titah Raja | — | Client-side timing bypass — server measures WPM between `/api/start` and `/api/submit`, fire them back-to-back | [3108/misc/titah-raja](3108/misc/titah-raja/titah-raja-writeup.md) |
+| Mobile | Bahtera | 100 | Flag stored as two Base64 string constants in `PomodoroViewModel` — static DEX/jadx extraction | [3108/mobile/bahtera](3108/mobile/bahtera/bahtera-writeup.md) |
+| Pwn | Cogan Alam | 100 | Adjacent-buffer overflow — writing past the *nama* field clobbers the *darjat* rank | [3108/pwn/cogan-alam](3108/pwn/cogan-alam/cogan-alam-writeup.md) |
+| RE | Adat Istiadat Raja | 100 | Stripped PIE ELF taking 16 bytes; constraint-solve the per-byte checks to derive the flag input | [3108/re/adat-istiadat-raja](3108/re/adat-istiadat-raja/adat-istiadat-raja-writeup.md) |
+| RE | House Of | 100 | Plaintext flag sitting unreferenced in `.rdata` — `strings` reveals it directly | [3108/re/house-of](3108/re/house-of/house-of-writeup.md) |
+| RE | Istana Guard | 100 | .NET assembly hiding `MaterialiseFlag` behind an `IsDebuggerPresent` gate; flip the check or reverse the build logic | [3108/re/istana-guard](3108/re/istana-guard/istana-guard-writeup.md) |
+| RE | Kuning Berdaulat | 100 | Un-stripped ELF with AES routines — answer 12 Panji/Jata questions correctly to unlock `flag.txt` | [3108/re/kuning-berdaulat](3108/re/kuning-berdaulat/kuning-berdaulat-writeup.md) |
+| Web | Titah Laju 2 | 100 | Python `eval` sandbox behind `/rate` — bypass the character/keyword blocklist to execute arbitrary code | [3108/web/titah-laju-2](3108/web/titah-laju-2/titah-laju-2-writeup.md) |
+
 ## About this repo
 
 Every writeup here follows the same shape: recon, the actual attack chain, and a lessons-learned section that keeps dead ends and mistakes in rather than editing them out. The point is to document the real process, not just the clean solve path.
