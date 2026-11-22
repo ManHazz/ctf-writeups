@@ -93,11 +93,23 @@ and voila, the second payload worked! we managed to abuse the server's misconfig
 
 the reason only the second one worked is that the checker and the actual fetcher didnt read the host the same way.
 
-the checker looks at whats after the '@'. the fetcher always looks at whats before the '\'.
+the checker looks at whats after the '@'. the fetcher always looks at whats before the 'backslash'.
 
-payload 1 is preview.quay.local\@status.internal, so after the '@' is status.internal, checker reads as not allowed,.
+payload 1 is
 
-payload 2 is status.internal\@preview.quay.local, so after the '@' is preview.quay.local, that passes the checker. but before the '\' is status.internal, and thats the part the fetcher actually sends the request to.
+```
+preview.quay.local\@status.internal
+```
+
+so after the '@' is status.internal, checker reads as not allowed,.
+
+payload 2 is
+
+```
+status.internal\@preview.quay.local
+```
+
+so after the '@' is preview.quay.local, that passes the checker. but before the 'backslash' is status.internal, and thats the part the fetcher actually sends the request to.
 
 so basically, checker looks at the right side and fetcher looks at the left side. if we put the internal host on the left side and an allowed host on the right, it passes the check and runs the internal host.
 
