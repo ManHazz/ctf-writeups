@@ -91,6 +91,16 @@ i tested both since i dont know which part does the server accepts to run as hos
 
 and voila, the second payload worked! we managed to abuse the server's misconfiguration and trick the server to send internal data
 
+the reason only the second one worked is that the checker and the actual fetcher didnt read the host the same way.
+
+the checker looks at whats after the '@'. the fetcher always looks at whats before the '\'.
+
+payload 1 is preview.quay.local\@status.internal, so after the '@' is status.internal, checker reads as not allowed,.
+
+payload 2 is status.internal\@preview.quay.local, so after the '@' is preview.quay.local, that passes the checker. but before the '\' is status.internal, and thats the part the fetcher actually sends the request to.
+
+so basically, checker looks at the right side and fetcher looks at the left side. if we put the internal host on the left side and an allowed host on the right, it passes the check and runs the internal host.
+
 the internal status quoted some interesting stuff, but i spent a few hours of my life trying to figure out what it meant and got nothing.
 
 after a lot of time wasted, i decided to come back to the totp function we got from nia's shed note.
@@ -134,7 +144,7 @@ while True:
                 print("admin pass ->", code)
                 exit()
             c += 1
-            if c % 9 == 0:                 
+            if c % 9 == 0:
                 s.post(url+"/login", json={"username":"username","password":"password"})
 ```
 
