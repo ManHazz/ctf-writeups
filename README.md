@@ -11,6 +11,7 @@ A collection of CTF and boot2root writeups, recon through root/flag, dead ends i
 | [HackTheBox](hackthebox/README.md) | Cyber Apocalypse challenges |
 | [3108CTF](3108/README.md) | Malaysia-themed CTF (Merdeka weekend), challenges across crypto, forensics, misc, mobile, pwn, RE and web |
 | [iHack 26](ihack26/README.md) | Quay Gate |
+| [ReCTF 2026](rectf26/README.md) | Web challenges — cookie forging, SQLi, SSTI, PHP deserialization, SAML XSW, and the Kestrel SQLi-to-RCE boss |
 
 Each folder has its own README listing the individual challenges.
 
