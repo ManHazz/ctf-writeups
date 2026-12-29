@@ -1,7 +1,7 @@
 # Open Book Writeup | ReCTF 2026
 
 Category: Web
-Difficulty: Medium
+Difficulty: Hard
 
 Open Book is an "operator handbook", a little docs portal. this is the plain version of the challenge, there are a few nastier variants (redacted and veil) that bolt filters on top, but this one is the clean starting point and a nice intro to php stream wrappers.
 

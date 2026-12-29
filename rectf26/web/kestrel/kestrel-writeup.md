@@ -27,8 +27,6 @@ LINE 1: SELECT * FROM animals ORDER BY id larp
                                           ^
 ```
 
-![raw postgres syntax error](screenshots/02-syntax-error.png)
-
 this error tells us two things. first, the query is literally `SELECT * FROM animals ORDER BY {order} {sort}` and my `sort` value got dropped in raw. second, the app isnt catching database errors at all, its printing the raw postgres error straight into the response. the `LINE 1:` format with the caret is postgres.
 
 after another few try and errors, i checked on the limits,
@@ -53,8 +51,6 @@ GET /report?order=id&sort=asc, (select 1/0)
 ERROR:  division by zero
 ```
 
-![division by zero error](screenshots/03-division-zero.png)
-
 voila, we got error-based sql injection. the expression actually ran, blew up, and the error came back in the body. so now i have a `SELECT` oracle sitting in the sort clause.
 
 to read actual data, the easiest way is a bad cast. feed postgres something that cant become a number and it complains with the exact string inside the quotes.
@@ -66,8 +62,6 @@ GET /report?order=id&sort=asc, (select cast(version() as int))
 ```
 ERROR:  invalid input syntax for type integer: "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
 ```
-
-![version leaked through a failed cast](screenshots/04-cast-leak.png)
 
 PostgreSQL 16.16, and the leak channel works. whatever i put in that cast comes back.
 

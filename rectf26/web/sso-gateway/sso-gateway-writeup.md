@@ -1,7 +1,7 @@
 # SSO Gateway Writeup | ReCTF 2026
 
 Category: Web
-Difficulty: Medium
+Difficulty: Hard
 
 SSO Gateway is a SAML relying party. the handout gives you one genuine, correctly-signed assertion for `intern@paperdesk.local` (`valid_response.b64`), and the goal is to arrive as administrator. so we have a valid signed login for a nobody user, and we need to turn it into admin without being able to forge the signature.
 

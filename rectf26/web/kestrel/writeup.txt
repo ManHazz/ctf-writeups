@@ -13,7 +13,6 @@ GET /report?order=id&sort=foo
 ERROR:  syntax error at or near "foo"
 LINE 1: SELECT * FROM animals ORDER BY id foo
 
-[screenshot: screenshots/02-syntax-error.png]
 
 so the query is literally SELECT * FROM animals ORDER BY {order} {sort}. order is whitelisted (bad value falls back to id) but sort is pasted straight in. the only guard is ";" in sort -> 400 invalid sort, so no stacked queries.
 
@@ -24,7 +23,6 @@ ORDER BY takes arbitrary scalar expressions, so the injection lives in sort:
 sort=asc, (select 1)          -> normal table
 sort=asc, (select 1/0)        -> ERROR: division by zero (returned in the body)
 
-[screenshot: screenshots/03-division-zero.png]
 
 every postgres error is an oracle, the app returns e.pgerror as text/plain.
 
@@ -33,7 +31,6 @@ the easy leak is a bad cast, postgres quotes the offending value back:
 sort=asc, (select cast(version() as int))
 ERROR: invalid input syntax for type integer: "PostgreSQL 16.16 (Debian ...)"
 
-[screenshot: screenshots/04-cast-leak.png]
 
 for values that already look numeric (oids, pids, counts) i prefixed with an x so the cast always fails:
 

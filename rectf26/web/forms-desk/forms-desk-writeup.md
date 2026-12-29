@@ -1,7 +1,7 @@
 # Forms Desk Writeup | ReCTF 2026
 
 Category: Web
-Difficulty: Medium
+Difficulty: Hard
 
 Forms Desk is an "element console", some internal ticketing thing behind a login. the whole gimmick of this one is in the name of the flag, so i wont spoil it yet, but the short version is someone patched a bug in one place and forgot the other.
 

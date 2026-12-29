@@ -1,7 +1,7 @@
 # Open Book: Redacted Writeup | ReCTF 2026
 
 Category: Web
-Difficulty: Medium
+Difficulty: Hard
 
 same handbook as plain open book, except compliance got involved this time. so this is a variation of open-book, and honestly i didnt really need ai for this one, i just reused the php://filter idea from the first one and worked around the new filters.
 

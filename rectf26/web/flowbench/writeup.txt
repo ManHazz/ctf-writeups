@@ -1,5 +1,5 @@
 flowbench
-web: medium
+web: hard
 
 App recon
 

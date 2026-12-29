@@ -1,7 +1,7 @@
 # Paperdesk Writeup | ReCTF 2026
 
 Category: Web
-Difficulty: Medium
+Difficulty: Hard
 
 Paperdesk is an e-ink display console. you write some markup, the app "compiles" it with its templating engine (laravel blade, same as upstream) and shows you the rendered view. the challenge tells you the platform secret is where production keeps it, in the app's environment file, and to go read it. so the goal is clear, get code execution and cat the `.env`.
 

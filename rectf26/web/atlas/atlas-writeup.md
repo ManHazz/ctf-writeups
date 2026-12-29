@@ -1,6 +1,6 @@
 # atlas Writeup
 
-*web: medium*
+*web: hard*
 
 ## 1. Initial Recon
 

@@ -1,6 +1,6 @@
 # flowbench Writeup
 
-*web: medium*
+*web: hard*
 
 ## App recon
 

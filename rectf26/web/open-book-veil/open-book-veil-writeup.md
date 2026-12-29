@@ -1,7 +1,7 @@
 # Open Book: Veil Writeup | ReCTF 2026
 
 Category: Web
-Difficulty: Medium
+Difficulty: Hard
 
 the third open book variant, handbook v2.2 with a "field-notes console" bolted on. this one took me the longest of the three because the flag isnt a php file you can just read, you have to go through the notes console to get to it.
 

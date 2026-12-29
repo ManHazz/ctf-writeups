@@ -1,7 +1,7 @@
 # Gateway Writeup | ReCTF 2026
 
 Category: Web
-Difficulty: Medium
+Difficulty: Hard
 
 Gateway is a NetScaler Gateway login page, the VPN appliance kind. the server header says `NSGW14.1 Python/3.12.16` and the footer says build 43.56. if that version number means nothing to you yet, it will in a second.
 

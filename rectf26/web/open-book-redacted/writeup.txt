@@ -1,5 +1,5 @@
 open book: redacted writeup
-web: medium
+web: hard
 
 1. Initial Recon
 
