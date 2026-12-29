@@ -1,0 +1,104 @@
+/* Archive: cool paper, near-black ink, one highlighter. Archivo does all the
+   work: expanded for labels, condensed for challenge names. */
+
+:root {
+  color-scheme: light dark;
+  --marker: #ffe14a;
+  --dim: #7b868c;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #14181a;
+    --ink: #e6ebed;
+    --soft: #a0abb1;
+    --line: #343c40;
+    --panel: #1f2528;
+    --link: #e6ebed;
+    --focus: #ffe14a;
+    --dim: #6f7a80;
+    --tok-key: #ff9ac6;
+    --tok-str: #9ad9a5;
+    --tok-num: #f2bd7c;
+    --tok-name: #9cc3ff;
+    --tok-note: #98a3a9;
+  }
+}
+
+body { font-family: 'Archivo', system-ui, sans-serif; }
+.home, .reader { max-width: 90rem; margin: 0 auto; padding: 0 var(--gutter) 6rem; }
+
+.mast { padding: clamp(2rem, 5vw, 4rem) 0 clamp(1.75rem, 3vw, 2.5rem); }
+.mast h1 { font-size: clamp(2rem, 5.2vw, 4.25rem); font-weight: 700; font-stretch: 112%; line-height: 1.02; letter-spacing: -.025em; text-wrap: balance; }
+.mast p { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: 1rem; font-size: 1.0625rem; color: var(--soft); }
+.mast a { color: var(--ink); text-decoration: underline; text-underline-offset: .2em; }
+:is(.mast a, .back, .source, .facts a, .index h2 a):hover { text-decoration: underline; text-decoration-thickness: 2px; }
+
+.controls { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 2.5rem; padding: 1.1rem 0 .75rem; border-top: 2px solid var(--ink); }
+.control > span, .find label { display: block; margin-bottom: .25rem; font-size: .8125rem; line-height: 1.4; color: var(--soft); }
+.events { flex-basis: 100%; }
+.choices { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
+.choices :is(a, button, label span) { display: inline-block; padding: .2rem 0; border: 0; border-bottom: 2px solid transparent; background: none; font-size: 1rem; font-weight: 500; line-height: 1.4; text-decoration: none; cursor: pointer; }
+.choices :is(a, button, label span):hover { border-color: var(--dim); }
+.choices a[aria-current], .choices :checked + span { border-color: var(--ink); font-weight: 700; }
+.choices label { position: relative; }
+.choices input { position: absolute; opacity: 0; }
+.choices :focus-visible + span { outline: 2px solid var(--focus); outline-offset: 3px; }
+.choices.marks { gap: 0 .5rem; margin-left: -.3rem; }
+.choices.marks button { padding-inline: .3rem; }
+.marks [aria-pressed='true'] { background: var(--marker); color: #14191c; }
+.find { position: relative; flex: 1 1 13rem; max-width: 22rem; margin-left: auto; }
+.find::before { content: ''; position: absolute; left: 0; bottom: .45rem; width: 1.25rem; height: 1.25rem; background: var(--ink); -webkit-mask: url('search.svg') center / contain no-repeat; mask: url('search.svg') center / contain no-repeat; pointer-events: none; }
+.find input { display: block; width: 100%; height: 2.1rem; padding: 0 0 0 1.75rem; border: 0; border-bottom: 2px solid var(--ink); border-radius: 0; background: none; font-size: 1rem; }
+.status { flex-basis: 100%; font-size: .875rem; color: var(--soft); }
+
+.index { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+.index section { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: .25rem 2rem; }
+.index section + section { margin-top: clamp(2rem, 4vw, 3.25rem); }
+.index h2 { position: sticky; top: 1rem; align-self: start; padding-top: .55rem; font-size: 1rem; font-weight: 700; font-stretch: 118%; line-height: 1.3; }
+.index h2 a { text-decoration: none; }
+.index h2 span { margin-left: .5rem; font-weight: 400; font-stretch: 100%; color: var(--soft); }
+.names { padding: 0; list-style: none; font-size: clamp(1.6rem, 3.1vw, 2.75rem); line-height: 1.24; font-weight: 560; font-stretch: 80%; letter-spacing: -.012em; }
+.names li { display: inline; }
+.names li::after { content: ' '; }
+.names a { text-decoration: none; }
+.names a span {
+  padding: 0 .08em;
+  margin: 0 -.08em;
+  background: linear-gradient(var(--marker), var(--marker)) 0 58% / 0 78% no-repeat;
+  -webkit-box-decoration-break: slice;
+  box-decoration-break: slice;
+  transition: background-size .28s cubic-bezier(.2, .8, .2, 1), color .15s;
+}
+.names small { margin: 0 .95rem 0 .3rem; font-size: .8125rem; font-weight: 400; font-stretch: 100%; letter-spacing: 0; line-height: 1; vertical-align: .95em; color: var(--soft); }
+.marking li:not(.hit) a { color: var(--dim); }
+.names .hit a span, .names a:hover span, .names a:focus-visible span { background-size: 100% 78%; color: #14191c; }
+.names a:focus-visible { outline-offset: 2px; }
+
+/* Writeup */
+.reader { padding-top: 1.75rem; }
+.reader-head { padding-bottom: 1.75rem; border-bottom: 2px solid var(--ink); }
+.reader-head h1 { margin: clamp(1.5rem, 4vw, 3rem) 0 1.25rem; font-size: clamp(2.25rem, 6vw, 4.75rem); font-weight: 650; font-stretch: 80%; line-height: 1; letter-spacing: -.02em; text-wrap: balance; }
+.back, .source, .facts a { text-underline-offset: .2em; }
+.source { display: inline-block; margin-top: 1.1rem; }
+.reader-body { padding-top: 2.25rem; font-size: 1.0625rem; }
+.toc { margin-bottom: 2rem; }
+.prose :is(h1, h2, h3) { font-weight: 700; font-stretch: 90%; letter-spacing: -.01em; }
+.pager { max-width: 46rem; margin-top: 4rem; padding-top: 1.25rem; border-top: 2px solid var(--ink); }
+
+@media (min-width: 68rem) {
+  .reader-body:has(.toc) { display: grid; grid-template-columns: 15rem minmax(0, 46rem); gap: 4rem; }
+  .toc { position: sticky; top: 1.5rem; align-self: start; max-height: calc(100dvh - 3rem); overflow-y: auto; }
+  .reader:has(.toc) .pager { margin-left: 19rem; }
+}
+@media (min-width: 80rem) {
+  .controls { position: sticky; top: 0; z-index: 1; background: var(--page); }
+  .index h2 { top: 11.5rem; }
+  .names a { scroll-margin-top: 12rem; }
+}
+@media (max-width: 48rem) {
+  .index section { grid-template-columns: minmax(0, 1fr); }
+  .index h2 { position: static; padding: 0; }
+  .find { flex-basis: 100%; max-width: none; margin: 0; }
+  .names small { margin-right: .6rem; }
+}

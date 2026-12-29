@@ -1,0 +1,353 @@
+[
+  {
+    "slug": "3108/adat-istiadat-raja",
+    "title": "Adat Istiadat Raja",
+    "event": "3108",
+    "category": "re",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/re/adat-istiadat-raja/adat-istiadat-raja-writeup.md"
+  },
+  {
+    "slug": "3108/bahtera",
+    "title": "Bahtera",
+    "event": "3108",
+    "category": "mobile",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/mobile/bahtera/bahtera-writeup.md"
+  },
+  {
+    "slug": "3108/cap-mohor-sembilan-mata",
+    "title": "Cap Mohor Sembilan Mata",
+    "event": "3108",
+    "category": "misc",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/misc/cap-mohor-sembilan-mata/cap-mohor-sembilan-mata-writeup.md"
+  },
+  {
+    "slug": "3108/cogan-alam",
+    "title": "Cogan Alam",
+    "event": "3108",
+    "category": "pwn",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/pwn/cogan-alam/cogan-alam-writeup.md"
+  },
+  {
+    "slug": "3108/house-of",
+    "title": "House Of",
+    "event": "3108",
+    "category": "re",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/re/house-of/house-of-writeup.md"
+  },
+  {
+    "slug": "3108/istana-guard",
+    "title": "Istana Guard",
+    "event": "3108",
+    "category": "re",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/re/istana-guard/istana-guard-writeup.md"
+  },
+  {
+    "slug": "3108/kuning-berdaulat",
+    "title": "Kuning Berdaulat",
+    "event": "3108",
+    "category": "re",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/re/kuning-berdaulat/kuning-berdaulat-writeup.md"
+  },
+  {
+    "slug": "3108/persemadian-seorang-raja",
+    "title": "Persemadian Seorang Raja",
+    "event": "3108",
+    "category": "misc",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/misc/persemadian-seorang-raja/persemadian-seorang-raja-writeup.md"
+  },
+  {
+    "slug": "3108/risalah-istana-anak-bukit",
+    "title": "Risalah Istana Anak Bukit",
+    "event": "3108",
+    "category": "forensics",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/forensics/risalah-istana-anak-bukit/risalah-istana-anak-bukit-writeup.md"
+  },
+  {
+    "slug": "3108/surat-pahlawan",
+    "title": "Surat Pahlawan",
+    "event": "3108",
+    "category": "crypto",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/crypto/surat-pahlawan/surat-pahlawan-writeup.md"
+  },
+  {
+    "slug": "3108/surat-pertabalan",
+    "title": "Surat Pertabalan",
+    "event": "3108",
+    "category": "crypto",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/crypto/surat-pertabalan/surat-pertabalan-writeup.md"
+  },
+  {
+    "slug": "3108/titah-laju-2",
+    "title": "Titah Laju 2",
+    "event": "3108",
+    "category": "web",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/web/titah-laju-2/titah-laju-2-writeup.md"
+  },
+  {
+    "slug": "3108/titah-raja",
+    "title": "Titah Raja",
+    "event": "3108",
+    "category": "misc",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/misc/titah-raja/titah-raja-writeup.md"
+  },
+  {
+    "slug": "3108/warkah-tergulung",
+    "title": "Warkah Tergulung",
+    "event": "3108",
+    "category": "crypto",
+    "difficulty": null,
+    "added": "2026-08-30",
+    "path": "3108/crypto/warkah-tergulung/warkah-tergulung-writeup.md"
+  },
+  {
+    "slug": "hackmyvm/artig",
+    "title": "Artig",
+    "event": "hackmyvm",
+    "category": "machine",
+    "difficulty": "easy",
+    "added": "2026-08-05",
+    "path": "hackmyvm/Easy/Artig/artig-writeup.md"
+  },
+  {
+    "slug": "hackmyvm/baby",
+    "title": "Baby",
+    "event": "hackmyvm",
+    "category": "machine",
+    "difficulty": "easy",
+    "added": "2026-11-21",
+    "path": "hackmyvm/Easy/Baby/baby-writeup.md"
+  },
+  {
+    "slug": "hackmyvm/bonjour",
+    "title": "Bonjour",
+    "event": "hackmyvm",
+    "category": "machine",
+    "difficulty": "easy",
+    "added": "2026-08-05",
+    "path": "hackmyvm/Easy/Bonjour/bonjour-writeup.md"
+  },
+  {
+    "slug": "hackmyvm/fuxa",
+    "title": "Fuxa",
+    "event": "hackmyvm",
+    "category": "machine",
+    "difficulty": "easy",
+    "added": "2026-08-05",
+    "path": "hackmyvm/Easy/Fuxa/fuxa-writeup.md"
+  },
+  {
+    "slug": "hackmyvm/longshao",
+    "title": "Longshao",
+    "event": "hackmyvm",
+    "category": "machine",
+    "difficulty": "easy",
+    "added": "2026-08-07",
+    "path": "hackmyvm/Easy/Longshao/longshao-writeup.md"
+  },
+  {
+    "slug": "hackmyvm/rooted",
+    "title": "Rooted",
+    "event": "hackmyvm",
+    "category": "machine",
+    "difficulty": "easy",
+    "added": "2026-08-07",
+    "path": "hackmyvm/Easy/Rooted/rooted-writeup.md"
+  },
+  {
+    "slug": "hackmyvm/yuan114",
+    "title": "Yuan114",
+    "event": "hackmyvm",
+    "category": "machine",
+    "difficulty": "easy",
+    "added": "2026-08-05",
+    "path": "hackmyvm/Easy/Yuan114/yuan114-writeup.md"
+  },
+  {
+    "slug": "hackthebox/gatery",
+    "title": "Gatery",
+    "event": "hackthebox",
+    "category": "web",
+    "difficulty": null,
+    "added": "2026-08-05",
+    "path": "hackthebox/cyber-apocalypse/web/gatery/gatery-writeup.md"
+  },
+  {
+    "slug": "ihack26/quay-gate",
+    "title": "Quay Gate",
+    "event": "ihack26",
+    "category": "web",
+    "difficulty": null,
+    "added": "2026-11-22",
+    "path": "ihack26/quay-gate/quay-gate-writeup.md"
+  },
+  {
+    "slug": "picoctf/more-sqli",
+    "title": "More SQLi",
+    "event": "picoctf",
+    "category": "web",
+    "difficulty": "medium",
+    "added": "2026-08-31",
+    "path": "picoctf/web/medium/More SQLi/writeup/moresqli-writeup.md"
+  },
+  {
+    "slug": "picoctf/no-fa",
+    "title": "No FA",
+    "event": "picoctf",
+    "category": "web",
+    "difficulty": "medium",
+    "added": "2026-08-28",
+    "path": "picoctf/web/medium/No FA/writeup/nofa-writeup.md"
+  },
+  {
+    "slug": "picoctf/secret-box",
+    "title": "Secret Box",
+    "event": "picoctf",
+    "category": "web",
+    "difficulty": "medium",
+    "added": "2026-08-28",
+    "path": "picoctf/web/medium/Secret Box/writeup/secretbox-writeup.md"
+  },
+  {
+    "slug": "picoctf/sql-direct",
+    "title": "SQL Direct",
+    "event": "picoctf",
+    "category": "web",
+    "difficulty": "medium",
+    "added": "2026-08-31",
+    "path": "picoctf/web/medium/SQL Direct/writeup/sqldirect-writeup.md"
+  },
+  {
+    "slug": "picoctf/sqlilite",
+    "title": "SQLiLite",
+    "event": "picoctf",
+    "category": "web",
+    "difficulty": "medium",
+    "added": "2026-08-31",
+    "path": "picoctf/web/medium/SQLiLite/writeup/sqlilite-writeup.md"
+  },
+  {
+    "slug": "picoctf/trickster",
+    "title": "Trickster",
+    "event": "picoctf",
+    "category": "web",
+    "difficulty": "medium",
+    "added": "2026-08-28",
+    "path": "picoctf/web/medium/Trickster/writeup/trickster-writeup.md"
+  },
+  {
+    "slug": "rectf26/atlas",
+    "title": "Atlas",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/atlas/atlas-writeup.md"
+  },
+  {
+    "slug": "rectf26/flowbench",
+    "title": "Flowbench",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/flowbench/flowbench-writeup.md"
+  },
+  {
+    "slug": "rectf26/forms-desk",
+    "title": "Forms Desk",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/forms-desk/forms-desk-writeup.md"
+  },
+  {
+    "slug": "rectf26/gateway",
+    "title": "Gateway",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/gateway/gateway-writeup.md"
+  },
+  {
+    "slug": "rectf26/kestrel",
+    "title": "Kestrel",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "insane",
+    "added": "2026-12-28",
+    "path": "rectf26/web/kestrel/kestrel-writeup.md"
+  },
+  {
+    "slug": "rectf26/open-book",
+    "title": "Open Book",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/open-book/open-book-writeup.md"
+  },
+  {
+    "slug": "rectf26/open-book-redacted",
+    "title": "Open Book Redacted",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/open-book-redacted/open-book-redacted-writeup.md"
+  },
+  {
+    "slug": "rectf26/open-book-veil",
+    "title": "Open Book Veil",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/open-book-veil/open-book-veil-writeup.md"
+  },
+  {
+    "slug": "rectf26/paperdesk",
+    "title": "Paperdesk",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/paperdesk/paperdesk-writeup.md"
+  },
+  {
+    "slug": "rectf26/sso-gateway",
+    "title": "SSO Gateway",
+    "event": "rectf26",
+    "category": "web",
+    "difficulty": "hard",
+    "added": "2026-12-28",
+    "path": "rectf26/web/sso-gateway/sso-gateway-writeup.md"
+  }
+]
