@@ -1,18 +1,21 @@
-# Paperdesk Writeup
+# Paperdesk Writeup | ReCTF 2026
 
-*web: medium*
+Category: Web
+Difficulty: Medium
 
-## 1. Initial Recon
+Paperdesk is an e-ink display console. you write some markup, the app "compiles" it with its templating engine (laravel blade, same as upstream) and shows you the rendered view. the challenge tells you the platform secret is where production keeps it, in the app's environment file, and to go read it. so the goal is clear, get code execution and cat the `.env`.
 
-paperdesk display console — an e-ink display API. the markup is compiled by the templating engine (laravel blade, same as upstream) and the resulting view is returned. accounts are self service and every account gets its own device.
+## First look
 
-the challenge says the platform secret is where production keeps it — in the application's environment file. read it.
+the console says every `/api` call needs a bearer token, and you register once to get one.
 
 ![paperdesk console](screenshots/01-console.png)
 
-## 2. Getting a Token and a Device
+quick aside since i had to look it up, an api token here is just a secret string the app hands you on register that you then send on every api call to prove who you are, same idea as a session cookie but for machine-to-machine calls. register gives you one, you paste it in, done.
 
-the console page says every `/api` call needs a bearer token, register once with `POST /api/register`.
+## Getting a token and a device
+
+first attempt at registering, i fumbled the curl (had the body format wrong), but the fix is a normal json post,
 
 ```
 $ curl -i -s -X POST http://localhost:8084/api/register -H 'Content-Type: application/json' -d '{"email":"user@gmail.com","password":"123456"}'
@@ -20,11 +23,11 @@ HTTP/1.1 201 Created
 {"api_token":"3ced0720e374cd66eb0e74a33478b29c"}
 ```
 
-pasted the token into the console, clicked Create device (office-desk) -> Device #1 ready.
+pasted the token into the console, clicked Create device (office-desk), and got Device #1 ready.
 
-## 3. Blade Injection
+## Blade injection
 
-the markup box default is already showing what the app does:
+the markup box ships with a default that tells you everything you need to know,
 
 ```php
 @php
@@ -32,9 +35,9 @@ the markup box default is already showing what the app does:
 @endphp
 ```
 
-so user markup is compiled by `BladeCompiler` and eval'd. `@php` runs raw php, there's no sandbox.
+so whatever i type gets handed to `BladeCompiler` and evaluated. and `@php ... @endphp` runs raw php. there's no sandbox, the "render sandbox" the challenge keeps mentioning is just blade compiling and running my input. so if i can echo a string, i can run `system()`.
 
-the app lives in `/app` (the webroot is `/var/www/html`, so `../../../app/.env` would also work from there). payload:
+the app lives in `/app` (the webroot is `/var/www/html`, so `../../../app/.env` would work too from there, but the absolute path is simpler). payload,
 
 ```php
 @php
@@ -42,7 +45,7 @@ the app lives in `/app` (the webroot is `/var/www/html`, so `../../../app/.env` 
 @endphp
 ```
 
-pressed Render & push and the rendered output was:
+hit Render & push, and the rendered output was the whole env file,
 
 ![rendered env with flag](screenshots/02-rendered-env.png)
 
@@ -55,8 +58,12 @@ DB_DSN=sqlite:/var/lib/paperdesk/paperdesk.sqlite
 PLATFORM_SECRET=rectf26{bl4d3_c0mp1l3s_wh4t_y0u_g1v3_1t}
 ```
 
-the "render sandbox" is just blade compiling and evaluating whatever we give it.
+voila, blade compiled exactly what i gave it, flag included.
 
 ```
 rectf26{bl4d3_c0mp1l3s_wh4t_y0u_g1v3_1t}
 ```
+
+## Patching
+
+don't compile user input as blade, ever. `BladeCompiler` turns templates into real php and runs it, so letting a user supply the template is just remote code execution with extra steps. if users need to provide display content, treat it as data and render it through an escaped, non-executing path (plain text, or a tiny whitelisted markup language you control), never through the template engine. there is no safe way to "sandbox" `@php`.
